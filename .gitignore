@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Node modules
+node_modules/
+clint/node_modules/
+
+# Build output
+clint/dist/
+
+# Uploads (temp files)
+server/uploads/
+
+# Face encodings (generated at runtime)
+server/face_encodings/
+
+# Kombai debug
+.kombai/
+
+# VS Code settings
+.vscode/
+
+# Database files
+*.db
+
+# Face images
+server/face_data/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
